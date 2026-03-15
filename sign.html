@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>WEXY Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0b0f19',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body
+    class="bg-white dark:bg-gray-800 flex items-center justify-center min-h-screen relative transition-colors duration-300">
+
+    <!-- Back to Home -->
+    <a href="index.html"
+        class="absolute top-6 left-12 text-gray-700 dark:text-gray-300 hover:text-sky-500 transition-colors">
+        ← Back to Home
+    </a>
+
+    
+    <div class="absolute top-6 right-12 flex items-center gap-2">
+
+        <div class="flex items-center gap-4 text-sm">
+            <label class="inline-flex items-center cursor-pointer">
+                <input type="checkbox" id="darkToggle" onclick="toggleDarkMode()"
+                    class="px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 sr-only peer">
+                <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peerfocus:ring-4 peer-focus:ring-blue-300 dark:peer-focus:ring-blue-800 rounded-full 
+peer dark:bg-gray-700 peer-checked:after:translate-x-full rtl:peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute 
+after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 
+peer-checked:bg-blue-600 dark:peer-checked:bg-blue-600"></div>
+            </label>
+        </div>
+
+    </div>
+
+    <!-- sign section-->
+    <div class="w-[90%] md:max-w-lg p-8 bg-white dark:bg-gray-800 shadow-lg rounded-xl">
+
+        <h2 class="text-2xl font-bold text-center text-gray-800 dark:text-gray-200 mb-6">
+            Create a WEXY Account
+        </h2>
+
+        <form class="space-y-4">
+
+            <input type="text" placeholder="Full Name" required
+                class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent text-gray-700 dark:text-gray-200 focus:outline-none focus:border-sky-500">
+
+            <input type="email" placeholder="Email" required
+                class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent text-gray-700 dark:text-gray-200 focus:outline-none focus:border-sky-500">
+
+            <input type="password" placeholder="Password" required
+                class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent text-gray-700 dark:text-gray-200 focus:outline-none focus:border-sky-500">
+
+            <input type="password" placeholder="Confirm Password" required
+                class="w-full p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-transparent text-gray-700 dark:text-gray-200 focus:outline-none focus:border-sky-500">
+
+            <button class="w-full bg-sky-500 hover:bg-sky-600 text-white py-3 rounded-lg transition">
+                Sign Up
+            </button>
+
+        </form>
+
+        <p class="text-center text-gray-600 dark:text-gray-400 mt-4">
+            Already have an account?
+            <a href="login.html" class="text-sky-500 hover:underline">Login</a>
+        </p>
+
+    </div>
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>

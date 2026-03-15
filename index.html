@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wexy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            darkBg: '#0b0f19',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="text-gray-900 dark:bg-gray-900 dark:text-gray-100">
+
+  <main>
+
+    <section id="home"
+      class=" lg:px-6 py-[80px] lg:py-6 bg-[url(images/hero-2-bg.4f136e2cb3334913d0ce.png)] min-h-screen relative bg-cover bg-no-repeat bg-center ">
+
+      <!-- navbar -->
+      <header
+        class="flex items-center justify-between px-10 py-8 lg:px-16 bg-white dark:bg-gray-900 shadow-md shadow-gray-200 dark:shadow-gray-800 fixed top-0 left-0 right-0 z-[999]">
+        <div class="text-3xl font-black text-sky-500 dark:text-sky-400 uppercase">
+          wexy
+        </div>
+
+        <nav class="hidden md:flex gap-6 text-md">
+          <a href="#home"
+            class="text-gray-500 hover:text-sky-600 hover:dark:text-sky-300 dark:text-gray-300 hover:border-b-2 hover:border-sky-600 pb-1 dark:hover:border-sky-400 font-medium transition capitalize">home</a>
+          <a href="#feature"
+            class="text-gray-500 hover:text-sky-600 hover:dark:text-sky-300 dark:text-gray-300 hover:border-b-2 hover:border-sky-600 pb-1 dark:hover:border-sky-400 font-medium transition capitalize">features</a>
+          <a href="#testimonial"
+            class="text-gray-500 hover:text-sky-600 hover:dark:text-sky-300 dark:text-gray-300 hover:border-b-2 hover:border-sky-600 pb-1 dark:hover:border-sky-400 font-medium transition capitalize">testimonial</a>
+          <a href="#pricing"
+            class="text-gray-500 hover:text-sky-600 hover:dark:text-sky-300 dark:text-gray-300 hover:border-b-2 hover:border-sky-600 pb-1 dark:hover:border-sky-400 font-medium transition capitalize">pricing</a>
+          <a href="#contact"
+            class="text-gray-500 hover:text-sky-600 hover:dark:text-sky-300 dark:text-gray-300 hover:border-b-2 hover:border-sky-600 pb-1 dark:hover:border-sky-400 font-medium transition capitalize">contact</a>
+        </nav>
+
+        <!-- mobile responsive -->
+        <nav
+          class="fixed inset-0 z-40 hidden flex gap-[20px] flex-col items-center justify-center bg-white dark:bg-gray-900 space-y-8 transition-all duration-300"
+          id="mobileMenu">
+
+          <!-- Close Button -->
+          <button id="closeMobileMenu" class="absolute top-6 right-6 text-gray-700 dark:text-gray-300 text-3xl">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+
+          <!-- Links -->
+          <a href="#home"
+            class="text-gray-500 dark:text-gray-200 font-medium text-2xl transition capitalize hover:text-sky-500 dark:hover:text-sky-400">home</a>
+          <a href="#feature"
+            class="text-gray-500 dark:text-gray-200 font-medium text-2xl transition capitalize hover:text-sky-500 dark:hover:text-sky-400">features</a>
+          <a href="#testimonial"
+            class="text-gray-500 dark:text-gray-200 font-medium text-2xl transition capitalize hover:text-sky-500 dark:hover:text-sky-400">testimonial</a>
+          <a href="#pricing"
+            class="text-gray-500 dark:text-gray-200 font-medium text-2xl transition capitalize hover:text-sky-500 dark:hover:text-sky-400">pricing</a>
+          <a href="#contact"
+            class="text-gray-500 dark:text-gray-200 font-medium text-2xl transition capitalize hover:text-sky-500 dark:hover:text-sky-400">contact</a>
+
+        </nav>
+
+
+
+        <div class="flex items-center gap-4 text-sm">
+          <label class="inline-flex items-center cursor-pointer">
+            <input type="checkbox" id="darkToggle" onclick="toggleDarkMode()"
+              class="px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 sr-only peer">
+            <div class="relative w-11 h-6 bg-gray-200 peer-focus:outline-none peerfocus:ring-4 peer-focus:ring-blue-300 dark:peer-focus:ring-blue-800 rounded-full 
+peer dark:bg-gray-700 peer-checked:after:translate-x-full rtl:peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute 
+after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 
+peer-checked:bg-blue-600 dark:peer-checked:bg-blue-600"></div>
+          </label>
+          <a href="login.html" class="text-gray-600 dark:text-gray-300">Login</a>
+          <a href="sign.html"
+            class="px-4 py-2 bg-sky-500 dark:bg-sky-400 text-gray-100 rounded-md hover:bg-sky-600 dark:hover:bg-sky-300">Sign
+            Up</a>
+        </div>
+
+        <button id="menuBtn" class="md:hidden text-3xl text-gray-700 dark:text-gray-200">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </header>
+
+
+      <!-- hero section -->
+      <div class="flex flex-col md:flex-row items-center justify-between mt-[100px] px-10 md:px-20 py-8">
+        <div class="max-w-xl space-y-6">
+          <h1 class="text-4xl md:text-6xl font-bold text-gray-800 dark:text-gray-100 capitalize">
+            manage your activity<br><span class="text-sky-600 dark:text-sky-400">with wexy</span>
+          </h1>
+          <p class="text-gray-600 text-lg dark:text-gray-300">
+            Maecenas tempus, tellus eget condimentum rhoncus quam semper libero
+            sit amet adipiscing sem neque sed ipsum nam quam nunc blandit vel luctus
+            pulvinar.
+          </p>
+          <div class="flex gap-4">
+            <a href="#"
+              class="px-6 py-3 bg-sky-600 dark:bg-sky-500  text-gray-100 rounded-md hover:bg-sky-700 dark:hover:bg-sky-400 transition capitalize">get
+              started today</a>
+            <a href="#"
+              class="px-6 py-3 border border-gray-400 text-gray-700 rounded-md hover:bg-gray-200 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-800 transition capitalize">download
+              app</a>
+          </div>
+        </div>
+
+
+        <div class="mt-10  md:w-1/2 md:mt-0">
+          <img src="images/hero-2-img.e00536899165fc0261f3.png" alt="mobile"
+            class=" p-4 w-full max-w-sm mx-auto rounded-2xl border border-gray-900 dark:border-gray-100 border-4">
+        </div>
+
+      </div>
+
+
+    </section>
+
+
+    <!-- feature section -->
+    <section id="feature" class="bg-white dark:bg-gray-950 py-[80px] px-6 md:px-20" id="feature">
+
+      <div class="text-center mb-12">
+        <p class="text-sm text-gray-500 dark:text-gray-400 uppercase ">our features</p>
+        <h2 class="text-3xl md:text-4xl font-semibold text-gray-800 dark:text-white mt-2">
+          Smart Solutions For Busy People
+        </h2>
+        <p class="text-gray-500 dark:text-gray-300 mt-4 max-w-xl mx-auto">
+          Sed ut perspiciatis unde omnis iste natus error voluptatem accusantium
+          doloremque rem aperiam.
+        </p>
+      </div>
+
+
+      <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+
+        <div class="flex justify-center md:justify-start gap-6 md:w-1/2">
+          <img src="images/features-1.bc7b2e31dc2030c17a64.png" alt="App UI Dark" class="w-full md:w-64 rounded-xl">
+        </div>
+
+        <div class="md:w-1/2 space-y-6">
+          <h3 class="text-2xl font-bold capitalize text-gray-800 dark:text-gray-100">
+            Discover your destination
+          </h3>
+          <p class="text-gray-600 dark:text-gray-300">
+            On the other hand, we
+            denounce with righteous
+            indignation so blinded that they cannot.
+          </p>
+
+
+          <div class="flex items-start gap-4">
+            <span class="fa-stack fa-1x  text-sky-600 dark:text-sky-500 p-3 rounded-full">
+              <i class="fa-solid fa-circle fa-stack-2x"></i>
+              <i class="fa-solid fa-flag fa-stack-1x fa-inverse"></i>
+            </span>
+
+            <p class="text-gray-700 dark:text-gray-300">
+              <span class="text-sky-500 font-semibold dark:text-sky-400">The wise therefore always
+                holds</span> in us matters to this principle a selection a rejects pleasures.
+            </p>
+          </div>
+
+
+          <div class="flex items-start gap-4">
+            <span class="fa-stack fa-1x  text-sky-600 dark:text-sky-500 p-3 rounded-full">
+              <i class="fa-solid fa-circle fa-stack-2x"></i>
+              <i class="fa-solid fa-book fa-stack-1x fa-inverse"></i>
+            </span>
+            <p class="text-gray-700 dark:text-gray-300">
+              Sed perspiciatis omnis a <span class="text-sky-500 dark:text-sky-400  font-semibold">natus error
+                accusantium
+                doloremque</span>
+              laudantium totam rem
+              aperiam eaque ipsa quae illo inventore.</p>
+          </div>
+
+
+          <div class="flex items-start gap-4">
+            <span class="fa-stack fa-1x   text-sky-600 dark:text-sky-500 p-3 rounded-full">
+              <i class="fa-solid fa-circle fa-stack-2x"></i>
+              <i class="fa-solid fa-lock fa-stack-1x fa-inverse"></i>
+            </span>
+            <p class="text-gray-700 dark:text-gray-300">
+              Et si quidem rerum facilis <span class="text-sky-500 dark:text-sky-400 font-semibold">es
+                expedita</span> distinctio am libero tempore cum <span
+                class="text-sky-500 dark:text-sky-400 font-semibold">soluta nobis est</span>.
+            </p>
+          </div>
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- pricing section -->
+    <section id="pricing" class="py-[80px] px-4 max-w-7xl mx-auto text-center">
+      <h3 class="text-sm uppercase text-gray-500 dark:text-gray-400">our pricing</h3>
+      <h2 class="text-3xl font-bold mb-2 capitalize">pricing plan</h2>
+      <p class="text-sm text-gray-500 dark:text-gray-400 mb-10">
+        Sed ut perspiciatis unde omnis iste natus error voluptatem accusantium
+        doloremque rem aperiam.
+      </p>
+
+
+      <div class="inline-flex mb-12 border rounded-full overflow-hidden dark:border-gray-700">
+        <button class="px-6 py-2 bg-sky-600 text-white font-bold">Monthly</button>
+        <button class="px-6 py-2 text-sky-700 dark:text-gray-300">Yearly</button>
+      </div>
+
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <div class="border rounded-xl shadow-sm p-8 dark:bg-gray-800 dark:border-gray-700">
+          <h3 class="text-lg font-bold mb-2">Free</h3>
+          <div class="text-sky-600 text-3xl font-bold mb-1">$0.00<span
+              class="text-base font-normal text-gray-500 dark:text-gray-400">/Month</span></div>
+          <ul class="mt-6 space-y-3 text-left">
+            <li><i class="fas fa-check text-sky-500 mr-2"></i>3 Projects</li>
+            <li><i class="fas fa-database text-sky-500 mr-2"></i>50GB
+              Storage</li>
+            <li><i class="fas fa-users text-sky-500 mr-2"></i>Unlimited
+              Contacts</li>
+            <li><i class="fas fa-globe text-sky-500 mr-2"></i>5 Domains</li>
+            <li><i class="fas fa-headset text-sky-500 mr-2"></i>Free Support <span
+                class="text-red-500 font-bold">24/7</span></li>
+          </ul>
+          <button
+            class="mt-6 w-full bg-sky-600 hover:bg-sky-700 text-gray-100 font-semibold py-2 rounded-lg transition">Choose
+            Plan</button>
+        </div>
+
+
+        <div class="relative border-2 border-sky-600 rounded-xl shadow-md p-8 dark:bg-gray-800 dark:border-sky-500">
+          <div class="absolute -top-3 right-4 bg-pink-600 text-white text-xs px-2 py-1 rounded-full">Most Popular</div>
+          <h3 class="text-lg font-semibold mb-2">Standard</h3>
+          <div class="text-sky-600 text-3xl font-bold mb-1">$29.00<span
+              class="text-base font-normal text-gray-500 dark:text-gray-400">/Month</span></div>
+          <ul class="mt-6 space-y-3 text-left">
+            <li><i class="fas fa-check text-sky-500 mr-2"></i>10 Projects</li>
+            <li><i class="fas fa-database text-sky-500 mr-2"></i>1TB Storage</li>
+            <li><i class="fas fa-users text-sky-500 mr-2"></i>Unlimited
+              Contacts</li>
+            <li><i class="fas fa-globe text-sky-500 mr-2"></i>12 Domains</li>
+            <li><i class="fas fa-headset text-sky-500 mr-2"></i>Free Support <span
+                class="text-red-500 font-bold">24/7</span></li>
+          </ul>
+          <button
+            class="mt-6 w-full bg-sky-600 hover:bg-sky-700 text-gray-100 font-semibold py-2 rounded-lg transition">Choose
+            Plan</button>
+        </div>
+
+
+        <div class="border rounded-xl shadow-sm p-8 dark:bg-gray-800 dark:border-gray-700">
+          <h3 class="text-lg font-semibold mb-2">Enterprice</h3>
+          <div class="text-sky-600 text-3xl font-bold mb-1">$49.00<span
+              class="text-base font-normal text-gray-500 dark:text-gray-400">/Month</span></div>
+          <ul class="mt-6 space-y-3 text-left">
+            <li><i class="fas fa-check text-sky-500 mr-2"></i>20 Projects</li>
+            <li><i class="fas fa-database text-sky-500 mr-2"></i>2.5TB Storage</li>
+            <li><i class="fas fa-users text-sky-500 mr-2"></i>Unlimited
+              Contacts</li>
+            <li><i class="fas fa-globe text-sky-500 mr-2"></i>18 Domains</li>
+            <li><i class="fas fa-headset text-sky-500 mr-2"></i>Free Support <span
+                class="text-red-500 font-bold">24/7</span></li>
+          </ul>
+          <button
+            class="mt-6 w-full bg-sky-600 hover:bg-sky-700 text-gray-100 font-semibold py-2 rounded-lg transition">Choose
+            Plan</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- testemonial section -->
+    <section class="py-20 bg-white dark:bg-gray-900 py-[100px]" id="testimonial">
+      <div class="max-w-4xl mx-auto px-6 text-center relative">
+        <h2 class="text-3xl font-bold text-gray-800 dark:text-gray-200 mb-12">
+          What People Say About WEXY
+        </h2>
+
+        <button id="prev"
+          class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full bg-sky-500 text-white hover:bg-sky-600">
+          <i class="fa-solid fa-angle-left"></i>
+        </button>
+
+        <div>
+
+          <!-- testimonial 1 -->
+
+          <div class="testimonial flex flex-col items-center active">
+
+            <img src="images/boy.jpg" class="w-40 h-40 rounded-full object-cover mb-4">
+
+            <p class="text-gray-600 dark:text-gray-300 text-lg max-w-xl mb-4">
+              "WEXY completely changed my fitness routine. The trainers are amazing
+              and the environment keeps me motivated every day."
+            </p>
+
+            <h4 class="font-semibold text-gray-800 dark:text-gray-200">
+              Michael Carter
+            </h4>
+
+          </div>
+
+
+          <!-- testimonial 2 -->
+
+          <div class="testimonial hidden flex flex-col items-center">
+
+            <img src="images/boy1.jpeg" class="w-40 h-40 rounded-full object-cover mb-4">
+
+            <p class="text-gray-600 dark:text-gray-300 text-lg max-w-xl mb-4">
+              "The equipment is modern and the atmosphere is energetic.
+              WEXY is the best gym experience I've had."
+            </p>
+
+            <h4 class="font-semibold text-gray-800 dark:text-gray-200">
+              Daniel Smith
+            </h4>
+
+          </div>
+
+
+          <!-- testimonial 3 -->
+
+          <div class="testimonial hidden flex flex-col items-center">
+
+            <img src="images/girl.jfif" class="w-40 h-40 rounded-full object-cover mb-4">
+
+            <p class="text-gray-600 dark:text-gray-300 text-lg max-w-xl mb-4">
+              "Joining WEXY was the best decision for my health.
+              The community here pushes you to become stronger."
+            </p>
+
+            <h4 class="font-semibold text-gray-800 dark:text-gray-200">
+              Alex Johnson
+            </h4>
+
+          </div>
+
+        </div>
+
+
+
+        <button id="next"
+          class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center rounded-full bg-sky-500 text-white hover:bg-sky-600">
+          <i class="fa-solid fa-angle-right"></i>
+        </button>
+
+
+      </div>
+
+    </section>
+
+
+
+
+    <!-- contact us -->
+    <section id="contact" class="max-w-7xl mx-auto py-[80px] px-6">
+      <div class="text-center mb-10">
+        <h3 class="text-sm uppercase text-gray-500 dark:text-gray-400 font-bold">Our Contact Us</h3>
+        <h2 class="text-3xl font-bold">Get in Touch</h2>
+        <p class="text-sm text-gray-500 dark:text-gray-400 mt-2">
+          Sed ut perspiciatis unde omnis iste natus error voluptatem accusantium
+          doloremque rem aperiam.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+
+        <div>
+          <div class="flex items-center mb-6">
+            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png" alt="Bot" class="w-10 h-10 mr-3">
+            <h3 class="text-2xl font-semibold">Say Hello!</h3>
+          </div>
+
+          <div class="mb-6">
+            <div class="flex items-center text-sky-500 mb-1">
+              <i class="fas fa-envelope mr-2"></i>
+              <span class="font-semibold">Email</span>
+            </div>
+            <p class="text-sm ml-24">wexy1@gmail.com</p>
+            <p class="text-sm ml-24">wexy2@gmail.com</p>
+          </div>
+
+
+          <div class="mb-6">
+            <div class="flex items-center text-sky-500 mb-1">
+              <i class="fas fa-phone-alt mr-2"></i>
+              <span class="font-semibold">Phone</span>
+            </div>
+            <p class="text-sm ml-24">(+01) 1234 5678 00</p>
+            <p class="text-sm ml-24">(+01) 1234 5678 90</p>
+          </div>
+
+
+          <div class="mb-6">
+            <div class="flex items-center text-sky-500 mb-1">
+              <i class="fas fa-map-marker-alt mr-2"></i>
+              <span class="font-semibold">Address</span>
+            </div>
+            <p class="text-sm ml-24"><span class="font-medium text-sky-500 dark:text-sky-300">New York Office</span><br>
+              331 Maple Street, Monroe Avenue, CA 90017</p>
+            <p class="text-sm ml-24 mt-2"><span class="font-medium text-sky-500 dark:text-sky-300">Anguilla
+                Office</span><br>
+              2118 Bird Spring, Creek Road, TX 77388</p>
+          </div>
+
+        </div>
+
+        <!--form -->
+        <form class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-md" id="form">
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+
+            <div>
+              <input type="text" placeholder="Your first name..." id="name"
+                class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+              <div id="nameerror" class="text-red-500 dark:text-red-400 font-medium"></div>
+            </div>
+            <div>
+              <input type="text" placeholder="Last first name..." id="lastname"
+                class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+              <div id="lasterror" class="text-red-500 dark:text-red-400 font-medium"></div>
+            </div>
+
+          </div>
+
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+
+            <div>
+              <input type="email" placeholder="Your email..." id="email"
+                class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+              <div id="emailerror" class="text-red-500 dark:text-red-400 font-medium"></div>
+            </div>
+            <div>
+              <input type="text" placeholder="Type phone number..." id="number"
+                class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+              <div id="numbererror" class="text-red-500 dark:text-red-400 font-medium"></div>
+            </div>
+
+          </div>
+
+          <div class="mb-4">
+            <input type="text" placeholder="Type subject..." id="subject"
+              class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+            <div id="subjecterror" class="text-red-500 dark:text-red-400 font-medium"></div>
+          </div>
+
+          <div class="mb-6">
+            <textarea rows="5" placeholder="Type messages..." id="message"
+              class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white"></textarea>
+            <div id="message-erorr" class="text-red-500 dark:text-red-400 font-medium"></div>
+          </div>
+
+          <button
+            class="bg-pink-600 hover:bg-pink-700 text-white font-semibold px-6 py-2 rounded shadow transition flex items-center"
+            type="submit">
+            SEND MESSAGES <i class="fas fa-paper-plane ml-2"></i>
+          </button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-gray-900 dark:bg-gray-800 text-gray-300 dark:text-gray-400 py-12">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-5 gap-10 text-sm">
+
+      <div>
+        <h2 class="text-white text-xl font-bold mb-3 flex items-center">
+          <i class="fas fa-window-restore mr-2"></i> WEXY
+        </h2>
+        <p class="mb-1">WEXY@gmail.com</p>
+        <p class="mb-3">+2012-345-6789</p>
+        <h3 class="text-white font-semibold mb-2">Follow Us</h3>
+        <div class="flex space-x-3">
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-skype"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">About Us</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Support Center</a></li>
+          <li><a href="#" class="hover:text-white">Customer Support</a></li>
+          <li><a href="#" class="hover:text-white">About Us</a></li>
+          <li><a href="#" class="hover:text-white">Copyright</a></li>
+          <li><a href="#" class="hover:text-white">Popular Campaign</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">Our Information</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Return Policy</a></li>
+          <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-white">Terms & Conditions</a></li>
+          <li><a href="#" class="hover:text-white">Site Map</a></li>
+          <li><a href="#" class="hover:text-white">Store Hours</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">My Account</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Press Inquiries</a></li>
+          <li><a href="#" class="hover:text-white">Social Media
+              Directories</a></li>
+          <li><a href="#" class="hover:text-white">Images & B-roll</a></li>
+
+          <li><a href="#" class="hover:text-white">Permissions</a></li>
+          <li><a href="#" class="hover:text-white">Speaker Requests</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">Policy</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Application Security</a></li>
+          <li><a href="#" class="hover:text-white">Software Principles</a></li>
+          <li><a href="#" class="hover:text-white">Unwanted Software
+              Policy</a></li>
+          <li><a href="#" class="hover:text-white">Responsible Supply
+              Chain</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+
+
+  <script src="main.js"></script>
+</body>
+
+</html>
